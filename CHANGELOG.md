@@ -1,5 +1,8 @@
 # Historial de cambios
 
+## v1.60.1
+- ANDROID: Ajustadas las **7 paletas de colores** en **modo claro** y **modo oscuro** a las recomendaciones tonales de **Material Design 3**, con fondos claros más luminosos, gris carbón equilibrado en oscuro, mejor contraste y separación más nítida entre tarjetas y superficies.
+
 ## v1.60.0
 - ANDROID: Nueva sección **Tonos predeterminados de la app** en **Ajustes → Alarmas y recordatorios** para elegir por separado el tono predeterminado de **Notificaciones y recordatorios** y de **Alarmas**, con vista previa y restablecimiento al del sistema.
 - ANDROID: Ahora también puedes fijar cualquier sonido como tono predeterminado directamente desde el **selector de tonos** y desde la **Suite de Sonidos**, con distintivo visual para identificar los predeterminados actuales.
