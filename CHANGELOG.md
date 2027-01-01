@@ -1,5 +1,10 @@
 # Historial de cambios
 
+## v1.60.0
+- ANDROID: Nueva sección **Tonos predeterminados de la app** en **Ajustes → Alarmas y recordatorios** para elegir por separado el tono predeterminado de **Notificaciones y recordatorios** y de **Alarmas**, con vista previa y restablecimiento al del sistema.
+- ANDROID: Ahora también puedes fijar cualquier sonido como tono predeterminado directamente desde el **selector de tonos** y desde la **Suite de Sonidos**, con distintivo visual para identificar los predeterminados actuales.
+- ANDROID: Cada nuevo evento, recordatorio, horario de predicación, alarma o rutina hereda automáticamente el tono predeterminado correspondiente sin alterar los existentes, con soporte en **copias de seguridad** y **sincronización en Google Drive**.
+
 ## v1.59.2
 - ANDROID: Al buscar actualizaciones después de saltar una o más versiones, ahora se reúnen automáticamente las novedades de todas las versiones intermedias tanto desde el historial general como desde los lanzamientos recientes publicados.
 
